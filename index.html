@@ -265,7 +265,7 @@ function sendOrder(number){
     'मोबाइल: '+mobile,
     'पता: '+address];
   if(customerLoc)lines.push('मेरी Location: https://www.google.com/maps?q='+customerLoc.lat+','+customerLoc.lng+(distKm!==null?' (दुकान से करीब '+distKm.toFixed(1)+' किमी)':''));
-  window.open('https://wa.me/'+number+'?text='+encodeURIComponent(lines.join('\n')),'_blank');
+  window.location.href='https://wa.me/'+number+'?text='+encodeURIComponent(lines.join('\n'));
 }
 document.getElementById('orderBtn1').addEventListener('click',function(){sendOrder('917464824863');});
 document.getElementById('orderBtn2').addEventListener('click',function(){sendOrder('917457097180');});
